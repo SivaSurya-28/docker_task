@@ -34,6 +34,11 @@ pipeline {
                 sh 'npm run build'
             }
         }
+	stage('Archive Artifacts') {
+    steps {
+        archiveArtifacts artifacts: 'dist/**', fingerprint: true
+    }
+}
 
         stage('Deploy') {
             steps {
