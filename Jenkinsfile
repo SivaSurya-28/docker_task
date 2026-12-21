@@ -10,6 +10,14 @@ pipeline {
                     url: 'https://github.com/SivaSurya-28/docker_task.git'
             }
         }
+stage('Install Node.js and npm') {
+    steps {
+        sh '''
+            sudo apt update
+            sudo apt install -y nodejs npm
+        '''
+    }
+}
 
         stage('Install Dependencies') {
             steps {
