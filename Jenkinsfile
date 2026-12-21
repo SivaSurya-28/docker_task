@@ -34,8 +34,8 @@ pipeline {
             steps {
                 sh 'docker build -t docker-task .'
                 sh '''
-                    docker stop docker-task || true
-                    docker rm docker-task || true
+                    docker stop docker-task_con || true
+                    docker rm docker-task_con || true
                     docker run -d --name docker-task_con -p 8081:80 docker-task
                 '''
             }
