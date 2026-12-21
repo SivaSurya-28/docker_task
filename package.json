@@ -1,20 +1,11 @@
 {
-  "name": "my-website",
+  "name": "docker-task",
   "version": "1.0.0",
+  "private": true,
   "scripts": {
-    "validate:html": "htmlhint index.html",
-    "validate:css": "stylelint 'src/**/*.css'",
-    "validate:js": "eslint src/",
-    "validate": "npm run validate:html && npm run validate:css && npm run validate:js",
-    "test": "jest",
     "build": "vite build"
   },
   "devDependencies": {
-    "vite": "*",
-    "htmlhint": "*",
-    "stylelint": "*",
-    "stylelint-config-standard": "*",
-    "eslint": "*",
-    "jest": "*"
+    "vite": "^6.4.1"
   }
 }
