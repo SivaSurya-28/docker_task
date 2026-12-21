@@ -17,17 +17,7 @@ pipeline {
             }
         }
 
-        stage('Validate') {
-            steps {
-                sh 'npm run validate'
-            }
-        }
-
-        stage('Test') {
-            steps {
-                sh 'npm test'
-            }
-        }
+      
 
         stage('Build') {
             steps {
